@@ -1,0 +1,162 @@
+1. Overall MIS: weighted attendance and fee collection rates
+enrolments | total_due | collected | outstanding | collection_pct | attendance_pct
+240 | 6116000 | 4398000 | 1718000 | 71.91 | 74.32
+
+2. Centre-level report
+centre | enrolments | collected | outstanding | attendance_pct
+Ghaziabad | 73 | 1346000 | 578000 | 68.0
+Gurugram | 58 | 1050000 | 434000 | 77.22
+Noida | 58 | 1002000 | 414000 | 76.91
+Delhi | 51 | 1000000 | 292000 | 77.42
+
+3. Monthly intake and associated fee collection by enrollment cohort
+enrollment_month | enrolments | collected
+2026-07 | 46 | 934000
+2026-08 | 47 | 716000
+2026-09 | 40 | 688000
+2026-10 | 38 | 754000
+2026-11 | 30 | 556000
+2026-12 | 39 | 750000
+
+4. Course-level fee gaps
+course | outstanding
+NEET | 832000
+JEE | 630000
+Foundation | 256000
+
+5. Students requiring attendance intervention (under 75%)
+student_id | centre | course | attendance_pct
+S0032 | Ghaziabad | JEE | 39.13
+S0111 | Ghaziabad | Foundation | 39.13
+S0086 | Ghaziabad | JEE | 40.0
+S0163 | Ghaziabad | Foundation | 40.0
+S0094 | Ghaziabad | NEET | 41.67
+S0006 | Ghaziabad | NEET | 43.48
+S0220 | Ghaziabad | JEE | 43.48
+S0198 | Ghaziabad | NEET | 44.0
+S0234 | Ghaziabad | Foundation | 44.0
+S0109 | Ghaziabad | NEET | 47.62
+S0116 | Ghaziabad | NEET | 47.83
+S0177 | Ghaziabad | NEET | 48.0
+S0017 | Ghaziabad | NEET | 50.0
+S0170 | Ghaziabad | JEE | 50.0
+S0044 | Ghaziabad | NEET | 52.0
+S0137 | Delhi | JEE | 52.0
+S0152 | Noida | NEET | 52.0
+S0186 | Gurugram | Foundation | 52.0
+S0215 | Gurugram | NEET | 52.0
+S0062 | Noida | NEET | 52.17
+S0180 | Ghaziabad | NEET | 52.17
+S0197 | Gurugram | JEE | 52.17
+S0064 | Ghaziabad | Foundation | 52.38
+S0194 | Ghaziabad | NEET | 54.17
+S0223 | Gurugram | JEE | 54.17
+S0071 | Gurugram | JEE | 54.55
+S0126 | Noida | NEET | 54.55
+S0158 | Gurugram | NEET | 54.55
+S0228 | Ghaziabad | NEET | 54.55
+S0022 | Ghaziabad | Foundation | 55.56
+S0037 | Ghaziabad | NEET | 55.56
+S0060 | Ghaziabad | Foundation | 55.56
+S0070 | Ghaziabad | Foundation | 55.56
+S0085 | Ghaziabad | JEE | 55.56
+S0080 | Ghaziabad | NEET | 56.0
+S0051 | Noida | Foundation | 56.52
+S0053 | Noida | Foundation | 56.52
+S0081 | Delhi | NEET | 56.52
+S0117 | Ghaziabad | JEE | 56.52
+S0148 | Ghaziabad | Foundation | 56.52
+S0225 | Ghaziabad | NEET | 56.52
+S0233 | Noida | NEET | 56.52
+S0023 | Gurugram | Foundation | 58.33
+S0039 | Noida | JEE | 58.33
+S0171 | Gurugram | JEE | 58.33
+S0183 | Noida | JEE | 58.33
+S0232 | Gurugram | JEE | 58.33
+S0125 | Noida | Foundation | 59.09
+S0131 | Delhi | JEE | 59.09
+S0046 | Gurugram | JEE | 60.0
+S0196 | Delhi | Foundation | 60.0
+S0216 | Delhi | JEE | 60.87
+S0005 | Ghaziabad | Foundation | 61.11
+S0093 | Noida | JEE | 61.9
+S0118 | Gurugram | Foundation | 61.9
+S0151 | Ghaziabad | Foundation | 61.9
+S0200 | Gurugram | JEE | 61.9
+S0004 | Noida | Foundation | 62.5
+S0030 | Ghaziabad | Foundation | 62.5
+S0123 | Ghaziabad | NEET | 63.16
+S0059 | Delhi | JEE | 63.64
+S0114 | Ghaziabad | NEET | 63.64
+S0127 | Noida | NEET | 63.64
+S0139 | Delhi | Foundation | 63.64
+S0035 | Ghaziabad | JEE | 64.0
+S0136 | Delhi | JEE | 64.0
+S0147 | Delhi | JEE | 64.0
+S0174 | Noida | JEE | 64.0
+S0157 | Noida | NEET | 65.0
+S0175 | Delhi | NEET | 65.0
+S0181 | Noida | Foundation | 65.0
+S0016 | Gurugram | JEE | 65.22
+S0001 | Delhi | JEE | 66.67
+S0013 | Delhi | Foundation | 66.67
+S0041 | Delhi | JEE | 66.67
+S0043 | Delhi | JEE | 66.67
+S0074 | Ghaziabad | JEE | 66.67
+S0082 | Noida | Foundation | 66.67
+S0100 | Delhi | NEET | 66.67
+S0102 | Gurugram | JEE | 66.67
+S0141 | Delhi | NEET | 66.67
+S0192 | Gurugram | Foundation | 66.67
+S0199 | Noida | Foundation | 66.67
+S0219 | Gurugram | NEET | 66.67
+S0230 | Gurugram | JEE | 66.67
+S0235 | Gurugram | Foundation | 66.67
+S0067 | Delhi | NEET | 68.0
+S0089 | Ghaziabad | JEE | 68.0
+S0078 | Ghaziabad | Foundation | 68.18
+S0091 | Noida | NEET | 68.18
+S0101 | Ghaziabad | JEE | 68.18
+S0028 | Noida | JEE | 68.42
+S0052 | Delhi | NEET | 68.42
+S0169 | Gurugram | JEE | 68.42
+S0205 | Gurugram | JEE | 68.42
+S0209 | Delhi | NEET | 68.42
+S0239 | Gurugram | JEE | 68.42
+S0027 | Gurugram | NEET | 69.57
+S0049 | Delhi | NEET | 69.57
+S0172 | Noida | Foundation | 70.0
+S0202 | Noida | Foundation | 70.0
+S0058 | Ghaziabad | NEET | 70.83
+S0076 | Delhi | Foundation | 70.83
+S0098 | Noida | NEET | 70.83
+S0176 | Ghaziabad | NEET | 70.83
+S0195 | Ghaziabad | Foundation | 70.83
+S0077 | Ghaziabad | Foundation | 71.43
+S0120 | Ghaziabad | NEET | 71.43
+S0134 | Delhi | Foundation | 71.43
+S0212 | Ghaziabad | JEE | 71.43
+S0033 | Noida | Foundation | 72.22
+S0203 | Gurugram | JEE | 72.22
+S0204 | Delhi | NEET | 72.22
+S0226 | Gurugram | Foundation | 72.22
+S0178 | Noida | NEET | 72.73
+S0231 | Noida | NEET | 72.73
+S0055 | Delhi | Foundation | 73.68
+S0092 | Gurugram | NEET | 73.68
+S0107 | Gurugram | NEET | 73.68
+
+6. Pending fees by centre, only centres with over 10 pending accounts
+centre | pending_accounts | outstanding
+Ghaziabad | 30 | 578000
+Gurugram | 27 | 434000
+Noida | 27 | 414000
+Delhi | 16 | 292000
+
+7. Duplicate IDs (expect none)
+student_id | occurrences
+(no rows)
+
+8. Missing key fields (expect none, checks staging data in a real pipeline)
+student_id | centre | course | enrollment_month | fee_due | fee_paid | classes_scheduled | classes_attended
+(no rows)

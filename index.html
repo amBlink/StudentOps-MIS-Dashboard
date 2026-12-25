@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Operations | MIS Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="brand"><span class="mark">S</span><div><strong>StudentOps</strong><small>Operations intelligence</small></div></div><span class="dataset">Synthetic dataset · Jul–Dec 2026</span></header>
+<main>
+<section class="intro"><div><p class="eyebrow">OPERATIONS / EDUCATION</p><h1>Student operations dashboard</h1><p>Monitor enrolments, fee collections and attendance across learning centres.</p></div><button id="export" class="primary">↓ Export CSV</button></section>
+<section class="filters" aria-label="Dashboard filters">
+<label>Centre<select id="centre"><option value="">All centres</option></select></label>
+<label>Course<select id="course"><option value="">All courses</option></select></label>
+<label>Enrollment month<select id="month"><option value="">All months</option></select></label>
+<label>Payment status<select id="status"><option value="">All statuses</option><option>Paid</option><option>Partial</option><option>Unpaid</option></select></label>
+<button id="reset" class="secondary">Reset filters</button>
+</section>
+<section class="kpis" aria-label="Performance indicators" aria-live="polite">
+<article><span>Enrolments</span><strong id="enrolments">—</strong><small>Student records</small></article>
+<article><span>Fees collected</span><strong id="collected">—</strong><small id="collectionRate">—</small></article>
+<article><span>Outstanding fees</span><strong id="outstanding">—</strong><small id="pending">—</small></article>
+<article><span>Attendance rate</span><strong id="attendance">—</strong><small id="atRisk">—</small></article>
+</section>
+<div class="charts">
+<section class="panel"><div class="heading"><div><h2>Fee collection by centre</h2><p>Collected and outstanding amounts (₹)</p></div><span class="legend"><i></i> Collected <i></i> Due</span></div><div id="centreChart" class="bar-chart"></div></section>
+<section class="panel"><div class="heading"><div><h2>Enrolment trend</h2><p>Student intake by month</p></div></div><div id="monthChart" class="month-chart"></div></section>
+</div>
+<section class="panel insights"><h2>Operational priorities</h2><div id="insights" aria-live="polite"></div></section>
+<section class="panel"><div class="heading table-heading"><div><h2>Student records</h2><p id="recordCount">—</p></div><label class="search">Search ID<input id="search" type="search" placeholder="e.g. S0042"></label></div>
+<div class="table-wrap"><table><thead><tr><th>Student ID</th><th>Centre</th><th>Course</th><th>Enrolled</th><th>Fee due</th><th>Fee paid</th><th>Attendance</th><th>Status</th></tr></thead><tbody id="records"></tbody></table></div>
+<div class="pagination"><button id="prev" class="secondary">← Previous</button><span id="pageInfo"></span><button id="next" class="secondary">Next →</button></div></section>
+<footer>Portfolio project · Akshita Gautam · Synthetic data, not actual student records</footer>
+</main>
+<script src="data/students.js"></script><script src="script.js"></script>
+</body></html>
