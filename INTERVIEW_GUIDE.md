@@ -1,6 +1,6 @@
 # Interview practice
 
-Use this as a practice project; describe the parts you have personally reviewed, run or modified, and do not present the synthetic data as employer data.
+The following notes cover the analytical decisions and limitations of this simulated MIS dashboard.
 
 **What problem does this solve?** An education operations team needs a clear view of enrolments, fees and attendance to prioritise daily follow-ups.
 
@@ -14,4 +14,4 @@ Use this as a practice project; describe the parts you have personally reviewed,
 
 **How would you extend it?** Add a dated payment transaction table, attendance events, access controls, and a scheduled data refresh.
 
-**Make it yours:** Try changing the synthetic seed, add a centre/course cross-tab in SQL, and build the Excel pivot using the guide. Explain the changes in your own words.
+**Further improvements:** Add a centre/course cross-tab in SQL and an Excel pivot report; compare both with the dashboard totals.
