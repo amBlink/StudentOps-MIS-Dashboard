@@ -1,6 +1,6 @@
 # StudentOps — Student Operations & MIS Dashboard
 
-A beginner-friendly analytics project for an education operations team to monitor enrolments, fee collections, attendance and follow-up priorities across four learning centres.
+An analytics dashboard for education operations teams to monitor enrolments, fee collections, attendance and follow-up priorities across four learning centres.
 
 ![Centre performance analysis](assets/centre-performance.png)
 
@@ -88,7 +88,8 @@ student-operations-mis/
 ├── assets/centre-performance.png
 └── tests/
     ├── test_analysis.py
-    └── test_dashboard.py
+    ├── test_dashboard.py
+    └── test_dashboard_logic.js
 ```
 
 ## Project Scope
